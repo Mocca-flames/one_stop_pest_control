@@ -1,0 +1,101 @@
+ONE STOP PEST CONTROL SA: IMAGE PROMPTS (ChatGPT / Nano Banana)
+=================================================================
+Save all finished images into:  img/new/   using the exact filenames below.
+The site already works without them (designed gradient fallbacks), so you can add them one by one.
+
+-----------------------------------------------------------------
+HOW TO USE
+-----------------------------------------------------------------
+1. In every generation, UPLOAD img/logo.png (the One Stop Pest Control logo with the cartoon mascot) as a reference image.
+2. Paste the GLOBAL STYLE BLOCK first, then the IMAGE PROMPT.
+3. Export as JPG (quality ~80), except where noted. Keep each file under 300 KB: run through squoosh.app or tinypng.com.
+4. Check EVERY image: if any face is still visible, regenerate or use the FIX PROMPT at the bottom.
+
+-----------------------------------------------------------------
+GLOBAL STYLE BLOCK (paste before every prompt)
+-----------------------------------------------------------------
+Premium commercial photography for a South African pest control company. Cinematic, high contrast, shallow depth of field, crisp detail. Colour grade: deep charcoal and forest-black shadows, warm amber highlights, with accents of vivid red (#E8412F). Realistic South African setting. Technicians wear branded red-and-black work uniforms, gloves, boots and PPE, including a full respirator/face mask.
+
+FACE RULE (very important): NO human face may ever be visible. Technicians always wear a respirator/face mask as part of their PPE, so wherever a person's face would appear, that respirator must fully cover it. There is no need to overlay the logo badge on faces. Alternatively show people from behind, from the neck down, or cropped at the shoulders. No readable faces, no eyes, no hair-and-face close-ups. Hands, tools and equipment may be shown freely.
+
+Other rules: no text, watermarks or fake phone numbers in the image unless stated. No copyrighted brands. Do not show graphic infestations: keep pests small, clean and tasteful (a few cockroaches or rats at a distance is fine, never gross-out close-ups).
+
+-----------------------------------------------------------------
+1) HERO
+-----------------------------------------------------------------
+FILE: hero-mobile.jpg      SIZE: 1080x1350 (4:5 portrait)      USE: top of site on phones (most important image)
+PROMPT:
+A technician in a red-and-black uniform and respirator, seen from a low three-quarter back angle, spraying treatment along the skirting of a modern South African living room at golden hour. The technician's head turned toward camera, face fully hidden by the respirator mask. Warm light streaming through windows, a fine mist catching the light. Leave the lower 40 percent of the frame darker and uncluttered for headline text overlay.
+
+FILE: hero-desktop.jpg     SIZE: 2400x1200 (2:1 wide)       USE: top of site on tablet/desktop
+PROMPT:
+Same scene and mood as the mobile hero but ultra-wide: technician on the left third, face hidden by the respirator mask, spraying along a kitchen/lounge wall. Large calm dark negative space on the left and centre for text overlay. Warm amber light on the right.
+
+-----------------------------------------------------------------
+2) THE THREE PROVINCES (core selling point)
+-----------------------------------------------------------------
+Rule for all three: landscape photo, no people, dusk/golden-hour light, same colour grade so they look like a matching trio.
+
+FILE: prov-gauteng.jpg     SIZE: 1280x800 (16:10)
+PROMPT: Johannesburg and Pretoria skyline at golden hour seen from a highway overpass, warm amber sky, city lights starting to glow, a single red-and-black branded service van small in the foreground. Cinematic.
+
+FILE: prov-kzn.jpg         SIZE: 1280x800 (16:10)
+PROMPT: KwaZulu-Natal coastline at golden hour: lush green hills meeting the Indian Ocean, palm trees, a long beachfront promenade, warm amber light. A small red-and-black branded service van parked on the roadside. Cinematic.
+
+FILE: prov-third.jpg       SIZE: 1280x800 (16:10)
+PROMPT: [REPLACE WITH THIRD PROVINCE] Recognisable landscape or city landmark of [THIRD PROVINCE NAME], South Africa, golden hour, same warm amber grade, a small red-and-black branded service van in the foreground. Cinematic.
+
+-----------------------------------------------------------------
+3) SERVICE CATEGORY CARDS (16:9, 1280x720)
+-----------------------------------------------------------------
+FILE: svc-rodents.jpg
+PROMPT: Close shot of a tamper-resistant rodent bait station being installed against a warehouse wall by gloved hands in a red-and-black uniform sleeve. Moody low light. No faces.
+
+FILE: svc-crawling.jpg
+PROMPT: Gloved technician hand applying gel bait in a clean commercial kitchen corner, steel surfaces, a few tiny cockroaches visible and retreating. Clean, clinical, tasteful.
+
+FILE: svc-flying.jpg
+PROMPT: Evening scene: a technician from behind operating a thermal fogging machine around a restaurant patio, soft fog catching warm string lights, mosquitoes implied by the mist only. Technician's head shown from behind or hidden by the respirator mask.
+
+FILE: svc-birds.jpg
+PROMPT: Technician on a ladder installing bird-proofing netting and spikes under the roof eaves of a commercial building, pigeons flying away in the background. Face hidden by the respirator mask or shown from behind.
+
+FILE: svc-termites.jpg
+PROMPT: Macro of damaged timber door frame with termite trails, a gloved hand holding a drill/injection tool beside it. Garden with trimmed lawn softly blurred behind. Warm raking light.
+
+FILE: svc-hygiene.jpg
+PROMPT: Technician in full white-and-red protective suit applying disinfectant mist in a bright clean commercial space. Face fully hidden by the respirator mask.
+
+-----------------------------------------------------------------
+4) WHO WE SERVE (3:4 portrait, 1080x1440)
+-----------------------------------------------------------------
+FILE: serve-domestic.jpg
+PROMPT: Warm family home exterior at dusk, glowing windows, a technician seen from behind walking up the path with a sprayer, small child's bicycle and a dog on the lawn (dog friendly, no human faces).
+
+FILE: serve-commercial.jpg
+PROMPT: A busy restaurant kitchen after hours, stainless steel, a technician inspecting under a counter with a torch, face hidden by the respirator mask. Clean and professional.
+
+FILE: serve-industrial.jpg
+PROMPT: Huge warehouse interior with tall pallet racking, forklift parked, a lone technician in the distance in the aisle, face hidden by the respirator mask. Dramatic perspective lines, cool light with warm amber accents.
+
+-----------------------------------------------------------------
+5) WHATSAPP + TEAM
+-----------------------------------------------------------------
+FILE: whatsapp-phone.jpg   SIZE: 1080x1350 (4:5)    USE: next to the quote form (desktop only)
+PROMPT: A hand holding a smartphone against a soft dark-green and amber background. The screen shows a generic green chat app conversation about a pest quote with the sender avatar being the One Stop Pest Control round logo. Use placeholder bubbles only, no real phone numbers, no readable personal names. Subtle floating bokeh lights.
+
+FILE: team-van.jpg         SIZE: 1600x1200 (4:3)    USE: "Our principles" section
+PROMPT: Three technicians in matching red-and-black uniforms standing in front of a branded service van at sunrise, arms crossed, confident pose. Each person's face is fully hidden by their respirator mask. Van is plain with a generic red stripe (no text). Warm backlight, cinematic.
+
+FILE: og-share.jpg         SIZE: 1200x630 (1.91:1)  USE: link preview on WhatsApp/Facebook
+PROMPT: Dark charcoal background with warm amber glow, three softly glowing red location pins connected by dashed amber lines (representing three provinces), the One Stop Pest Control logo centred at the top. Leave space; no other text. Premium and clean.
+
+-----------------------------------------------------------------
+FIX PROMPT (use if a face is visible or the mask looks wrong)
+-----------------------------------------------------------------
+"Edit this image. Keep everything exactly the same, but make sure the face of every person is fully hidden by their respirator/face mask (or turn the person away from the camera), so no skin, eyes, nose or mouth are visible. Do not overlay the logo badge on faces. Do not change anything else."
+
+TIPS
+- Nano Banana is best at keeping the PPE/mask consistent. Generate the scene in ChatGPT first if you prefer, then run the FIX PROMPT in Nano Banana.
+- Generate hero-mobile.jpg first. If the vibe is right, reuse its description for the rest.
+- Province 3 is a placeholder until you confirm which province it is.

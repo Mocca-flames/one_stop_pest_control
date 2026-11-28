@@ -1,0 +1,3 @@
+Pillow>=11.3
+# Optional fallback for older Pillow versions without native AVIF support:
+# pillow-avif-plugin
